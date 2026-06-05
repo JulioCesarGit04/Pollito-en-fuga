@@ -1,0 +1,53 @@
+
+</script>
+<script type="module" src="./src/main.js"></script>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0,
+        maximum-scale=1.0, minimum-scale=1.0, user-scalable=no" />
+  <link rel="stylesheet" href="style.css">
+  <title>Pollito en fuga</title>
+</head>
+<body>
+  <div id="background"></div>
+  <div id="gameContainer">
+
+    <div id="ui">
+      <div class="stat">🏆 <span id="best">0</span></div>
+      <div class="stat">📍 <span id="score">0</span></div>
+      <div class="stat">💰 <span id="coins">0</span></div>
+      <button id="musicBtn" class="stat music-btn" title="Música">🔇</button>
+      <button id="pauseBtn" class="stat music-btn" title="Pausa">⏸</button>
+    </div>
+
+    <canvas id="c"></canvas>
+
+    <div id="overlay">
+      <div class="menuCard"></div>
+    </div>
+
+    <div id="mobileControls">
+      <div class="dpad" id="btn-up">⬆</div>
+      <div class="dpad" id="btn-left">⬅</div>
+      <div class="dpad" id="btn-down">⬇</div>
+      <div class="dpad" id="btn-right">➡</div>
+    </div>
+
+  </div>
+
+  <!-- Audio -->
+  <audio id="bgMusic" src="assets/audio/musica.mp3" loop></audio>
+  <audio id="deathSound" src="assets/audio/efecto_muerte.mp3"></audio>
+  <audio id="jumpSound"  src="assets/audio/efecto_salto.mp3"></audio>
+  <audio id="deathMusic" src="assets/audio/musica_muerte.mp3" loop></audio>
+  <audio id="carSound" src="assets/audio/AudioCarro.mp3" loop></audio>
+  <audio id="trainSound" src="assets/audio/AudioTren.mp3" loop></audio>
+  <!-- Sonido de moneda (opcional: si no tienes el archivo, simplemente no suena) -->
+  <audio id="coinSound"  src="assets/audio/moneda.mp3"></audio>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
+
